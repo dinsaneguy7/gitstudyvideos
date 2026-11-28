@@ -1,0 +1,37 @@
+[
+  {
+    "start": 0.1,
+    "end": 5.512,
+    "text": "A brilliant idea that fails even one of three filters crashes on launch day!"
+  },
+  {
+    "start": 5.463,
+    "end": 15.638,
+    "text": "To evaluate any startup idea for five to ten marks, pass it through the DFV Triad: Desirability, Feasibility, and Viability."
+  },
+  {
+    "start": 15.637,
+    "end": 20.887,
+    "text": "Filter one: Desirability—do customers urgently want it?"
+  },
+  {
+    "start": 20.887,
+    "end": 26.887,
+    "text": "Filter two: Feasibility—can your BIM team build and operate it reliably?"
+  },
+  {
+    "start": 26.887,
+    "end": 33.188,
+    "text": "Filter three: Viability—do unit economics generate sustainable profit?"
+  },
+  {
+    "start": 33.188,
+    "end": 43.938,
+    "text": "Example: Drone pizza in Kathmandu may score high on Desirability, but fail Feasibility and Viability due to wires, weather, and cost!"
+  },
+  {
+    "start": 43.938,
+    "end": 46.275,
+    "text": "I Explained For Your Ease."
+  }
+]

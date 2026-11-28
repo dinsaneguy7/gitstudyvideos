@@ -1,0 +1,57 @@
+[
+  {
+    "start": 0.1,
+    "end": 3.138,
+    "text": "Stuck inventing a startup from scratch?"
+  },
+  {
+    "start": 3.087,
+    "end": 7.05,
+    "text": "Don't—steal an existing product and run it through SCAMPER!"
+  },
+  {
+    "start": 7.05,
+    "end": 13.137,
+    "text": "SCAMPER is Bob Eberle's seven-prompt checklist to remix any boring service into a fresh venture."
+  },
+  {
+    "start": 13.137,
+    "end": 20.85,
+    "text": "Let's remix a standard Kathmandu local bus: S for Substitute: swap paper tickets for eSewa QR passes."
+  },
+  {
+    "start": 20.85,
+    "end": 25.913,
+    "text": "C for Combine: merge live GPS tracking with Ncell SMS alerts."
+  },
+  {
+    "start": 25.913,
+    "end": 29.85,
+    "text": "A for Adapt: copy Uber's upfront fare screen."
+  },
+  {
+    "start": 29.85,
+    "end": 34.113,
+    "text": "M for Modify: add ladies-only and student seat filters."
+  },
+  {
+    "start": 34.112,
+    "end": 39.05,
+    "text": "P for Put to another use: use empty night buses for parcel logistics."
+  },
+  {
+    "start": 39.05,
+    "end": 43.237,
+    "text": "E for Eliminate: kill cash-change arguments with conductors."
+  },
+  {
+    "start": 43.237,
+    "end": 48.25,
+    "text": "R for Reverse: let commuters pre-book seats before the bus leaves the park!"
+  },
+  {
+    "start": 48.25,
+    "end": 50.575,
+    "text": "I Explained For Your Ease."
+  }
+]

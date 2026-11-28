@@ -1,0 +1,9 @@
+Cooking from a strict recipe versus whatever's in your fridge. That's Sarasvathy's Causation versus Effectuation.
+Exam trap: these are decision logics under uncertainty, not founder types. One founder uses Effectuation early, Causation when scaling.
+One: Starting Point. Causation picks a fixed goal, then gathers resources. Effectuation uses available means: who I am, what I know, whom I know.
+Two: View of Future. Causation forecasts a predictable future. Effectuation sees it as unpredictable and co-created.
+Three: Risk Attitude. Causation chases expected return. Effectuation caps risk at affordable loss.
+Four: Outsiders. Causation treats rivals as competitors. Effectuation builds self-selected partner alliances.
+Five: Nepal IT Examples. A bank budgeting five crore for a portal is Causation. Kathmandu CS grads bootstrapping a clinic SaaS MVP is Effectuation.
+Five-mark hack: clarify it's a decision logic, draw the 5-basis table, add Nepal examples.
+I Explained For Your Ease.

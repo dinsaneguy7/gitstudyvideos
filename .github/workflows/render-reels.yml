@@ -1,0 +1,68 @@
+name: Render Remotion Reels
+
+on:
+  workflow_dispatch:
+    inputs:
+      comps:
+        description: "Comma-separated composition IDs (e.g. Reel37Comp,Reel38Comp,Reel39Comp)"
+        required: true
+        default: "Reel24Comp,Reel25Comp,Reel26Comp,Reel27Comp,Reel28Comp,Reel29Comp,Reel30Comp,Reel31Comp,Reel32Comp,Reel33Comp,Reel34Comp,Reel35Comp,Reel36Comp"
+
+jobs:
+  prepare:
+    runs-on: ubuntu-latest
+    outputs:
+      matrix: ${{ steps.set-matrix.outputs.matrix }}
+    steps:
+      - name: Build composition matrix
+        id: set-matrix
+        run: |
+          JSON=$(python3 -c '
+          import json, os
+          raw = os.environ["COMPS"]
+          items = [x.strip() for x in raw.split(",") if x.strip()]
+          print(json.dumps(items))
+          ')
+          echo "matrix=$JSON" >> "$GITHUB_OUTPUT"
+        env:
+          COMPS: ${{ inputs.comps }}
+
+  render:
+    needs: prepare
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      max-parallel: 20
+      matrix:
+        comp: ${{ fromJson(needs.prepare.outputs.matrix) }}
+    steps:
+      - name: Checkout repo
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js 20
+        uses: actions/setup-node@v4
+        with:
+          node-version: 20
+          cache: "npm"
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Ensure Remotion browser
+        run: npx remotion browser ensure
+
+      - name: Render ${{ matrix.comp }}
+        run: |
+          mkdir -p out
+          npx remotion render src/index.ts "${{ matrix.comp }}" "out/${{ matrix.comp }}.mp4" \
+            --concurrency=4 \
+            --x264-preset=veryfast \
+            --image-format=jpeg \
+            --jpeg-quality=85
+
+      - name: Upload rendered MP4
+        uses: actions/upload-artifact@v4
+        with:
+          name: ${{ matrix.comp }}
+          path: out/${{ matrix.comp }}.mp4
+          retention-days: 7
