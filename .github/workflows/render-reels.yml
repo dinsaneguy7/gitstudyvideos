@@ -1,12 +1,19 @@
-name: Render Remotion Reels
+name: Render & Publish Remotion Reels
 
 on:
   workflow_dispatch:
     inputs:
       comps:
-        description: "Comma-separated composition IDs (e.g. Reel37Comp,Reel38Comp,Reel39Comp)"
+        description: "Comma-separated composition IDs (e.g. Reel37Comp,Reel38Comp)"
         required: true
         default: "Reel37Comp,Reel38Comp,Reel39Comp,Reel40Comp,Reel41Comp,Reel42Comp,Reel43Comp,Reel44Comp,Reel45Comp,Reel46Comp,Reel47Comp,Reel48Comp,Reel49Comp,Reel50Comp,Reel51Comp,Reel52Comp,Reel53Comp,Reel54Comp,Reel55Comp,Reel56Comp,Reel57Comp,Reel58Comp"
+      release_tag:
+        description: "GitHub Release tag for this subject (e.g. it248-reels, it249-reels, it250-reels, it277-reels)"
+        required: true
+        default: "it248-reels"
+
+permissions:
+  contents: write
 
 jobs:
   prepare:
@@ -60,9 +67,34 @@ jobs:
             --image-format=jpeg \
             --jpeg-quality=85
 
-      - name: Upload rendered MP4
+      - name: Upload rendered MP4 artifact
         uses: actions/upload-artifact@v4
         with:
           name: ${{ matrix.comp }}
           path: out/${{ matrix.comp }}.mp4
           retention-days: 7
+
+  publish:
+    needs: render
+    if: always()
+    runs-on: ubuntu-latest
+    steps:
+      - name: Download all rendered artifacts
+        uses: actions/download-artifact@v4
+        with:
+          path: rendered_all
+          merge-multiple: true
+
+      - name: Publish MP4s to GitHub Release (${{ inputs.release_tag }})
+        env:
+          GH_TOKEN: ${{ github.token }}
+          TAG: ${{ inputs.release_tag }}
+        run: |
+          if ! gh release view "$TAG" >/dev/null 2>&1; then
+            gh release create "$TAG" --title "IEFE Study Reels ($TAG)" --notes "Auto-published Study Hub exam reels."
+          fi
+          shopt -s nullglob
+          files=(rendered_all/*.mp4)
+          if [ ${#files[@]} -gt 0 ]; then
+            gh release upload "$TAG" "${files[@]}" --clobber
+          fi
