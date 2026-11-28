@@ -1,0 +1,42 @@
+[
+  {
+    "start": 0.1,
+    "end": 7.087,
+    "text": "Should a lean Nepali startup build its own cold-chain trucks and payment rails, or orchestrate external vendors?"
+  },
+  {
+    "start": 7.037,
+    "end": 13.738,
+    "text": "Asset-light startups scale faster by mastering Supply Chain, Vendor Management, and Capacity Planning."
+  },
+  {
+    "start": 13.738,
+    "end": 27.375,
+    "text": "First, enforce strict Vendor SLAs on third-party cloud hosts, SMS OTP gateways, and Fonepay or e-Sewa payment rails, keeping backup failover providers ready so one outage never halts logins."
+  },
+  {
+    "start": 27.375,
+    "end": 35.4,
+    "text": "Second, run asset-light logistics partnerships—like KrishiCloud contracting third-party cold vans across Kavre and Chitwan."
+  },
+  {
+    "start": 35.4,
+    "end": 43.962,
+    "text": "Third, apply Capacity Planning before Dashain and Tihar flash sales by running load tests and provisioning auto-scaling cloud nodes."
+  },
+  {
+    "start": 43.962,
+    "end": 49.913,
+    "text": "Single-vendor dependency during festival traffic spikes causes catastrophic checkout crashes."
+  },
+  {
+    "start": 49.913,
+    "end": 56.25,
+    "text": "Combine multi-vendor failover with pre-festival cloud auto-scaling in five-mark operational answers."
+  },
+  {
+    "start": 56.25,
+    "end": 58.575,
+    "text": "I Explained For Your Ease."
+  }
+]

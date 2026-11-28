@@ -6,7 +6,7 @@ on:
       comps:
         description: "Comma-separated composition IDs (e.g. Reel37Comp,Reel38Comp,Reel39Comp)"
         required: true
-        default: "Reel24Comp,Reel25Comp,Reel26Comp,Reel27Comp,Reel28Comp,Reel29Comp,Reel30Comp,Reel31Comp,Reel32Comp,Reel33Comp,Reel34Comp,Reel35Comp,Reel36Comp"
+        default: "Reel37Comp,Reel38Comp,Reel39Comp,Reel40Comp,Reel41Comp,Reel42Comp,Reel43Comp,Reel44Comp,Reel45Comp,Reel46Comp,Reel47Comp,Reel48Comp,Reel49Comp,Reel50Comp,Reel51Comp,Reel52Comp,Reel53Comp,Reel54Comp,Reel55Comp,Reel56Comp,Reel57Comp,Reel58Comp"
 
 jobs:
   prepare:

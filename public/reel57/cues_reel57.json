@@ -1,0 +1,42 @@
+[
+  {
+    "start": 0.1,
+    "end": 8.387,
+    "text": "A Nepali ride-sharing platform wanted to launch inter-district buses without permits, until one legal review stopped a massive shutdown."
+  },
+  {
+    "start": 8.338,
+    "end": 16.888,
+    "text": "Once risks are identified, startups apply four standard response strategies: Avoid, Reduce, Transfer, and Accept."
+  },
+  {
+    "start": 16.887,
+    "end": 23.562,
+    "text": "First, Avoid: skip ultra-risky scope like unlicensed lending or storing raw card CVVs."
+  },
+  {
+    "start": 23.562,
+    "end": 34.413,
+    "text": "Second, Reduce or Mitigate: lower likelihood and impact using MFA, AES-256 encryption, CI/CD testing, and daily off-site backups."
+  },
+  {
+    "start": 34.413,
+    "end": 43.5,
+    "text": "Third, Transfer: shift financial liability via cyber insurance, rider accident policies, or AWS uptime SLAs."
+  },
+  {
+    "start": 43.5,
+    "end": 49.188,
+    "text": "Fourth, Accept: absorb minor low-impact UI glitches fixed in weekly sprints."
+  },
+  {
+    "start": 49.188,
+    "end": 55.75,
+    "text": "Memorize all four strategies with crisp Nepali IT examples for two-mark and five-mark questions."
+  },
+  {
+    "start": 55.75,
+    "end": 57.837,
+    "text": "I Explained For Your Ease."
+  }
+]

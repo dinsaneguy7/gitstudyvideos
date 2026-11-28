@@ -36,6 +36,28 @@ import { Reel33Comp } from "./Reel33Comp";
 import { Reel34Comp } from "./Reel34Comp";
 import { Reel35Comp } from "./Reel35Comp";
 import { Reel36Comp } from "./Reel36Comp";
+import { Reel37Comp } from "./Reel37Comp";
+import { Reel38Comp } from "./Reel38Comp";
+import { Reel39Comp } from "./Reel39Comp";
+import { Reel40Comp } from "./Reel40Comp";
+import { Reel41Comp } from "./Reel41Comp";
+import { Reel42Comp } from "./Reel42Comp";
+import { Reel43Comp } from "./Reel43Comp";
+import { Reel44Comp } from "./Reel44Comp";
+import { Reel45Comp } from "./Reel45Comp";
+import { Reel46Comp } from "./Reel46Comp";
+import { Reel47Comp } from "./Reel47Comp";
+import { Reel48Comp } from "./Reel48Comp";
+import { Reel49Comp } from "./Reel49Comp";
+import { Reel50Comp } from "./Reel50Comp";
+import { Reel51Comp } from "./Reel51Comp";
+import { Reel52Comp } from "./Reel52Comp";
+import { Reel53Comp } from "./Reel53Comp";
+import { Reel54Comp } from "./Reel54Comp";
+import { Reel55Comp } from "./Reel55Comp";
+import { Reel56Comp } from "./Reel56Comp";
+import { Reel57Comp } from "./Reel57Comp";
+import { Reel58Comp } from "./Reel58Comp";
 
 export const RemotionRoot: React.FC = () => {
   return (
@@ -328,6 +350,28 @@ export const RemotionRoot: React.FC = () => {
         width={1080}
         height={1920}
       />
+      <Composition id="Reel37Comp" component={Reel37Comp} durationInFrames={1380} fps={30} width={1080} height={1920} />
+      <Composition id="Reel38Comp" component={Reel38Comp} durationInFrames={1710} fps={30} width={1080} height={1920} />
+      <Composition id="Reel39Comp" component={Reel39Comp} durationInFrames={1665} fps={30} width={1080} height={1920} />
+      <Composition id="Reel40Comp" component={Reel40Comp} durationInFrames={1725} fps={30} width={1080} height={1920} />
+      <Composition id="Reel41Comp" component={Reel41Comp} durationInFrames={1710} fps={30} width={1080} height={1920} />
+      <Composition id="Reel42Comp" component={Reel42Comp} durationInFrames={1605} fps={30} width={1080} height={1920} />
+      <Composition id="Reel43Comp" component={Reel43Comp} durationInFrames={1605} fps={30} width={1080} height={1920} />
+      <Composition id="Reel44Comp" component={Reel44Comp} durationInFrames={1800} fps={30} width={1080} height={1920} />
+      <Composition id="Reel45Comp" component={Reel45Comp} durationInFrames={1575} fps={30} width={1080} height={1920} />
+      <Composition id="Reel46Comp" component={Reel46Comp} durationInFrames={1650} fps={30} width={1080} height={1920} />
+      <Composition id="Reel47Comp" component={Reel47Comp} durationInFrames={1680} fps={30} width={1080} height={1920} />
+      <Composition id="Reel48Comp" component={Reel48Comp} durationInFrames={1710} fps={30} width={1080} height={1920} />
+      <Composition id="Reel49Comp" component={Reel49Comp} durationInFrames={1695} fps={30} width={1080} height={1920} />
+      <Composition id="Reel50Comp" component={Reel50Comp} durationInFrames={1560} fps={30} width={1080} height={1920} />
+      <Composition id="Reel51Comp" component={Reel51Comp} durationInFrames={1650} fps={30} width={1080} height={1920} />
+      <Composition id="Reel52Comp" component={Reel52Comp} durationInFrames={1770} fps={30} width={1080} height={1920} />
+      <Composition id="Reel53Comp" component={Reel53Comp} durationInFrames={1485} fps={30} width={1080} height={1920} />
+      <Composition id="Reel54Comp" component={Reel54Comp} durationInFrames={1830} fps={30} width={1080} height={1920} />
+      <Composition id="Reel55Comp" component={Reel55Comp} durationInFrames={1815} fps={30} width={1080} height={1920} />
+      <Composition id="Reel56Comp" component={Reel56Comp} durationInFrames={1695} fps={30} width={1080} height={1920} />
+      <Composition id="Reel57Comp" component={Reel57Comp} durationInFrames={1785} fps={30} width={1080} height={1920} />
+      <Composition id="Reel58Comp" component={Reel58Comp} durationInFrames={1485} fps={30} width={1080} height={1920} />
     </>
   );
 };

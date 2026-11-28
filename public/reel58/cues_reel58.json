@@ -1,0 +1,27 @@
+[
+  {
+    "start": 0.1,
+    "end": 7.025,
+    "text": "A vague worry like maybe we get hacked is useless; a scored Risk Register turns anxiety into engineering action."
+  },
+  {
+    "start": 6.975,
+    "end": 15.012,
+    "text": "Build a Risk Matrix by multiplying Likelihood from one to five by Impact from one to five, yielding a Risk Score up to twenty-five."
+  },
+  {
+    "start": 15.012,
+    "end": 33.438,
+    "text": "A Risk Register logs each threat, score, response strategy, and owner: Festival Traffic Spike scores four times four equals sixteen Critical, Reduced via load testing and CDN caching; Database Breach scores fifteen High, Reduced via MFA and Transferred via cyber insurance; while Minor UI Glitches score four Low and get Accepted."
+  },
+  {
+    "start": 33.438,
+    "end": 45.212,
+    "text": "That completes Unit Three—from Osterwalder's nine-block BMC and six-part VPC, to Revenue, Break-Even, Triple Bottom Line, the Business Plan, Operational SLAs, and the Risk Register."
+  },
+  {
+    "start": 45.212,
+    "end": 47.6,
+    "text": "I Explained For Your Ease."
+  }
+]

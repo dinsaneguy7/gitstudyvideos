@@ -1,0 +1,37 @@
+[
+  {
+    "start": 0.1,
+    "end": 7.875,
+    "text": "Think of startup costs as two buckets: one leaks every month even at zero sales, while the other grows with every order."
+  },
+  {
+    "start": 7.825,
+    "end": 16.288,
+    "text": "Fixed Costs, like developer salaries, office rent, and base cloud servers, stay constant even during a zero-order strike."
+  },
+  {
+    "start": 16.288,
+    "end": 24.55,
+    "text": "Variable Costs, like Khalti gateway fees, SMS OTPs, and rider payouts, scale directly per transaction."
+  },
+  {
+    "start": 24.55,
+    "end": 40.2,
+    "text": "Founders also pick between two philosophies: Cost-Driven models automate everything for low mass-market pricing, like bulk SMS APIs, while Value-Driven models invest in premium UX and dedicated support for higher enterprise margins."
+  },
+  {
+    "start": 40.2,
+    "end": 45.525,
+    "text": "Ignoring variable gateway and cashback costs makes growth burn cash faster."
+  },
+  {
+    "start": 45.525,
+    "end": 51.012,
+    "text": "Master both tables for guaranteed two-mark and five-mark TU exam questions."
+  },
+  {
+    "start": 51.013,
+    "end": 53.388,
+    "text": "I Explained For Your Ease."
+  }
+]
