@@ -1,0 +1,32 @@
+[
+  {
+    "start": 0.1,
+    "end": 6.587,
+    "text": "A static twelve-month budget written in January becomes fiction by March when a competitor slashes prices!"
+  },
+  {
+    "start": 6.537,
+    "end": 11.488,
+    "text": "That is why agile startups use Rolling Budgets and Activity-Based Budgeting."
+  },
+  {
+    "start": 11.488,
+    "end": 24.013,
+    "text": "Activity-Based Budgeting ties every rupee directly to cost-driving activities—like support tickets handled, server API calls, or delivery rides completed—instead of vague department totals."
+  },
+  {
+    "start": 24.012,
+    "end": 32.15,
+    "text": "A Rolling Budget continuously adds one new month or quarter ahead as the current period ends, keeping a live twelve-month forecast."
+  },
+  {
+    "start": 32.15,
+    "end": 40.575,
+    "text": "Pair both with Variance Analysis: comparing Budgeted versus Actual spend monthly so you spot overspending before your runway vanishes!"
+  },
+  {
+    "start": 40.575,
+    "end": 42.938,
+    "text": "I Explained For Your Ease."
+  }
+]

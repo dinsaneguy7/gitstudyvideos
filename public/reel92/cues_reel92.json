@@ -1,0 +1,37 @@
+[
+  {
+    "start": 0.1,
+    "end": 4.712,
+    "text": "How do you know whether your users secretly hate your app before they cancel?"
+  },
+  {
+    "start": 4.662,
+    "end": 8.15,
+    "text": "Measure Net Promoter Score, or NPS!"
+  },
+  {
+    "start": 8.15,
+    "end": 13.35,
+    "text": "Ask one question: 'From zero to ten, how likely are you to recommend us?"
+  },
+  {
+    "start": 13.35,
+    "end": 19.725,
+    "text": "Nines and tens are Promoters; sevens and eights are Passives; zero to six are Detractors."
+  },
+  {
+    "start": 19.725,
+    "end": 24.138,
+    "text": "NPS equals percent Promoters minus percent Detractors!"
+  },
+  {
+    "start": 24.137,
+    "end": 35.062,
+    "text": "Pair NPS with automated lifecycle onboarding—welcome tutorials, milestone nudges, and fast ticket SLAs—so Detractors get rescued into loyal Promoters!"
+  },
+  {
+    "start": 35.062,
+    "end": 37.438,
+    "text": "I Explained For Your Ease."
+  }
+]

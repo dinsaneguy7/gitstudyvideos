@@ -1,0 +1,37 @@
+[
+  {
+    "start": 0.1,
+    "end": 4.137,
+    "text": "Want to launch a fintech wallet or an ISP in Nepal?"
+  },
+  {
+    "start": 4.088,
+    "end": 10.488,
+    "text": "A normal OCR certificate isn't enough—you need sector-specific regulatory licenses!"
+  },
+  {
+    "start": 10.488,
+    "end": 25.05,
+    "text": "For Fintech and Digital Payments: Nepal Rastra Bank, or NRB, issues Payment Service Provider (PSP) licenses like eSewa and Khalti, and Payment System Operator (PSO) licenses like Fonepay."
+  },
+  {
+    "start": 25.05,
+    "end": 33.1,
+    "text": "For Telecom and ISPs: Nepal Telecommunications Authority, or NTA, regulates WorldLink and Ncell."
+  },
+  {
+    "start": 33.1,
+    "end": 43.812,
+    "text": "For HealthTech or EdTech: Ministry approvals plus strict data privacy and user-consent compliance under ETA 2063 and the Privacy Act 2075!"
+  },
+  {
+    "start": 43.812,
+    "end": 54.8,
+    "text": "Exam contrast: General e-commerce needs OCR plus Ward plus PAN; regulated sectors like fintech require prior NRB approval before taking a single rupee!"
+  },
+  {
+    "start": 54.8,
+    "end": 57.188,
+    "text": "I Explained For Your Ease."
+  }
+]

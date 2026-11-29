@@ -1,0 +1,26 @@
+WEBVTT
+
+00:00:00.100 --> 00:00:08.825
+You paste a free GitHub library into your startup's paid SaaS—and accidentally trigger a legal bomb forcing you to open-source your entire product!
+
+00:00:08.775 --> 00:00:13.800
+That is why Software Licensing is a favorite TU BIM exam question.
+
+00:00:13.800 --> 00:00:21.650
+Proprietary licenses—like Microsoft Windows or Adobe—keep source code closed and charge per-seat or subscription fees.
+
+00:00:21.650 --> 00:00:27.850
+Open-Source licenses share source code, but split into two camps: Permissive and Copyleft!
+
+00:00:27.850 --> 00:00:38.188
+Permissive licenses like MIT and Apache 2.0 let you use, modify, and sell the code inside closed-source commercial startups—just keep the copyright notice!
+
+00:00:38.188 --> 00:00:47.425
+Copyleft licenses like GPL are viral: if you ship GPL code inside your product, you must release your modified source code under GPL too!
+
+00:00:47.425 --> 00:00:54.925
+Exam rule: Pick MIT or Apache for commercial SaaS dependencies, and audit GPL packages before shipping.
+
+00:00:54.925 --> 00:00:57.000
+I Explained For Your Ease.
+

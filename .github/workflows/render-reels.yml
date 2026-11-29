@@ -6,7 +6,7 @@ on:
       comps:
         description: "Comma-separated composition IDs (e.g. Reel37Comp,Reel38Comp)"
         required: true
-        default: "Reel37Comp,Reel38Comp,Reel39Comp,Reel40Comp,Reel41Comp,Reel42Comp,Reel43Comp,Reel44Comp,Reel45Comp,Reel46Comp,Reel47Comp,Reel48Comp,Reel49Comp,Reel50Comp,Reel51Comp,Reel52Comp,Reel53Comp,Reel54Comp,Reel55Comp,Reel56Comp,Reel57Comp,Reel58Comp"
+        default: "Reel59Comp,Reel60Comp,Reel61Comp,Reel62Comp,Reel63Comp,Reel64Comp,Reel65Comp,Reel66Comp,Reel67Comp,Reel68Comp,Reel69Comp,Reel70Comp,Reel71Comp,Reel72Comp,Reel73Comp,Reel74Comp,Reel75Comp,Reel76Comp,Reel77Comp,Reel78Comp,Reel79Comp,Reel80Comp,Reel81Comp,Reel82Comp,Reel83Comp,Reel84Comp,Reel85Comp,Reel86Comp,Reel87Comp,Reel88Comp,Reel89Comp,Reel90Comp,Reel91Comp,Reel92Comp,Reel93Comp,Reel94Comp,Reel95Comp,Reel96Comp,Reel97Comp,Reel98Comp,Reel99Comp,Reel100Comp,Reel101Comp,Reel102Comp,Reel103Comp,Reel104Comp,Reel105Comp,Reel106Comp,Reel107Comp,Reel108Comp,Reel109Comp,Reel110Comp,Reel111Comp,Reel112Comp"
       release_tag:
         description: "GitHub Release tag for this subject (e.g. it248-reels, it249-reels, it250-reels, it277-reels)"
         required: true
